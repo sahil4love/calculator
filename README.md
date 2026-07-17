@@ -2,14 +2,14 @@
 
 This repository contains a simple, minimalist calculator built while revising core JavaScript concepts and practicing DOM manipulation.
 
-## 🚀 Features
+## Features
 
 - **On-Screen Button Inputs**: Click on numbers and operator buttons to build math expressions.
 - **Keyboard Support**: Full keyboard input support (`0-9`, `+`, `-`, `*`, `/`, `%`, `Enter`, `Backspace`, `Escape`).
 - **Input Filtering**: Ignores non-mathematical keys to prevent invalid input.
 - **Error Handling**: Uses `try...catch` block to handle invalid syntax gracefully.
 
-## 🧠 Key JavaScript Concepts Revised
+##  Key JavaScript Concepts Revised
 
 1. **DOM Selection**: `document.getElementById` and `document.querySelectorAll`.
 2. **Event Handling**: `addEventListener('click')` and `addEventListener('keydown')`.
